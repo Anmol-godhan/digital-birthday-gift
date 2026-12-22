@@ -3,10 +3,15 @@ const envelope = document.getElementById("envelope");
 const openButton = document.getElementById("openButton");
 const instruction = document.getElementById("instruction");
 const continueButton = document.getElementById("continueButton");
+const birthdayMusic = document.getElementById("birthdayMusic");
 
 // Open envelope
 
 openButton.addEventListener("click", function () {
+
+    birthdayMusic.play().catch(function(error) {
+        console.log("Music could not start:", error);
+    });
 
     envelope.classList.add("open");
 
