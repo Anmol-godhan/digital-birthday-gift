@@ -1,9 +1,11 @@
-
 const envelope = document.getElementById("envelope");
 const openButton = document.getElementById("openButton");
 const instruction = document.getElementById("instruction");
 const continueButton = document.getElementById("continueButton");
 const birthdayMusic = document.getElementById("birthdayMusic");
+
+const envelopePage = document.getElementById("envelopePage");
+const birthdayPage = document.getElementById("birthdayPage");
 
 // Open envelope
 
@@ -45,19 +47,29 @@ for (let i = 0; i < 18; i++) {
         (7 + Math.random() * 6) + "s";
 
     petalsContainer.appendChild(petal);
+
 }
 
-// Continue to the gift page
+// Continue to birthday page
+
 continueButton.addEventListener("click", function () {
 
-    sessionStorage.setItem(
-        "birthdayMusicTime",
-        birthdayMusic.currentTime
-    );
+    envelopePage.style.display = "none";
 
-    document.body.classList.add("page-transition");
+    birthdayPage.style.display = "block";
 
-    setTimeout(function () {
-        window.location.href = "gift.html";
-    }, 700);
+    window.scrollTo(0, 0);
+
 });
+
+// Back to envelope
+
+function showEnvelope() {
+
+    birthdayPage.style.display = "none";
+
+    envelopePage.style.display = "block";
+
+    window.scrollTo(0, 0);
+
+}
