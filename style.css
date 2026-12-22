@@ -565,3 +565,13 @@ body {
 body.page-transition {
     opacity: 0;
 }
+/* FIX BIRTHDAY PAGE ALIGNMENT */
+
+#envelopePage,
+#birthdayPage {
+    width: 100%;
+}
+
+.gift-page {
+    overflow: visible;
+}
