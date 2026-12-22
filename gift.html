@@ -156,7 +156,25 @@
     <div class="back-to-envelope">
     <a href="./index.html">← Back to the Envelope</a>
 </div>
-    </main>
+   </main>
+
+<audio id="birthdayMusic" loop>
+    <source src="audio/birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const birthdayMusic = document.getElementById("birthdayMusic");
+
+    const savedTime = sessionStorage.getItem("birthdayMusicTime");
+
+    if (savedTime) {
+        birthdayMusic.currentTime = Number(savedTime);
+    }
+
+    birthdayMusic.play().catch(function(error) {
+        console.log("Music could not continue:", error);
+    });
+</script>
 
 </body>
 </html>
