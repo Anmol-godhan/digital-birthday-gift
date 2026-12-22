@@ -281,7 +281,7 @@ h1 {
 .welcome-section {
     width: 90%;
     max-width: 650px;
-    margin-top: 25px;
+    margin: 25px auto 0;
     padding: 45px 35px;
     background: #fff8ee;
     border: 1px solid #e7c9bd;
