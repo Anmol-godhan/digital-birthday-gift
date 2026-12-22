@@ -162,10 +162,13 @@ h1 {
 }
 
 .bottom-note {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: 22px;
+    position: relative;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    text-align: center;
+    width: 100%;
+    margin-top: 30px;
     font-size: 10px;
     letter-spacing: 3px;
     color: #b58b89;
