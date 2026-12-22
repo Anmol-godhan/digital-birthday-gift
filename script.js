@@ -49,6 +49,12 @@ for (let i = 0; i < 18; i++) {
 
 // Continue to the gift page
 continueButton.addEventListener("click", function () {
+
+    sessionStorage.setItem(
+        "birthdayMusicTime",
+        birthdayMusic.currentTime
+    );
+
     document.body.classList.add("page-transition");
 
     setTimeout(function () {
